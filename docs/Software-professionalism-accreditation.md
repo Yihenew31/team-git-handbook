@@ -31,3 +31,10 @@ ABET is one well-known accrediting body, based in the United States. The Seoul A
 ## Example Git commands
 
 
+
+## Example Git commands
+
+```bash
+git add docs/Software-professionalism-accreditation.md
+git commit -m "Add accreditation page"
+```
