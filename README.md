@@ -1,4 +1,4 @@
 # team-git-handbook
 
-Team Members:
+Team Members:Yihenew (Maintainer)
 
