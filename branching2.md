@@ -1,5 +1,3 @@
-Here is the updated file content with all five requested changes:
-
 # Software Professionalism and Accreditation
 
 ## 1. Software Professionalism
@@ -41,6 +39,14 @@ A university wants to introduce a new Software Engineering degree program. Befor
 
 Software engineers should follow established professional codes of conduct that guide their decisions and behavior. For example, the ACM/IEEE Software Engineering Code of Ethics emphasizes public interest, product quality, professional judgment, and respect for colleagues.
 
+Examples include:
+
+ACM Code of Ethics and Professional Conduct: Developed by the Association for Computing Machinery (ACM), this code provides ethical guidelines for computing professionals. It emphasizes contributing to society, avoiding harm, being honest, respecting privacy, and maintaining professional competence.
+
+IEEE Code of Ethics: Developed by the Institute of Electrical and Electronics Engineers (IEEE), this code guides engineers to act with honesty, integrity, fairness, and responsibility. It emphasizes public safety, avoiding conflicts of interest, and improving the understanding of technology and its impact on society.
+
+ACM/IEEE Software Engineering Code of Ethics: Developed jointly by ACM and IEEE, this code specifically guides software engineers in making ethical and professional decisions. It emphasizes public interest, product quality, professional judgment, and respect for colleagues.
+
 **Example Git Commands**
 
 ```
@@ -49,3 +55,5 @@ git commit -m "Update software professionalism and accreditation notes"
 ```
 
 In general, software professionalism ensures that software engineers work responsibly, ethically, and competently, while accreditation helps maintain the quality of software engineering education. Both contribute to building a trustworthy and responsible software engineering profession.
+
+## Name: Yididiya Daniel   ID: 1745/18
