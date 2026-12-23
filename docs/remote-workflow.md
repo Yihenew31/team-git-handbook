@@ -52,11 +52,11 @@ Unlike professional certification, which generally demonstrates knowledge or com
 
 ###### 5. Importance of Software Licensing
 
-Protects the intellectual property of developers.
-Defines users’ legal rights and responsibilities.
-Encourages collaboration through open-source development.
-Prevents unauthorized copying and distribution.
-Supports software innovation and development.
+- Protects the intellectual property of developers.
+- Defines users’ legal rights and responsibilities.
+- Encourages collaboration through open-source development.
+- Prevents unauthorized copying and distribution.
+- Supports software innovation and development.
 
 ####### 6. Difference Between Certification and Licensing
 
@@ -84,10 +84,13 @@ grep -n "Permission" LICENSE
 
 This command searches the license file for the word “Permission” and displays the matching lines.
 
-######### 8. Conclusion
+
+ ######### 8. Practical Example
+A company developing banking software can obtain certification to demonstrate that its product meets security standards. It can also use a software license to define how customers are allowed to use the application.
+
+########## 9. Conclusion
 
 Software certification and licensing play essential roles in professional software engineering.
 Certification demonstrates that professionals, products, or processes meet established requirements, while licensing establishes legal permissions and responsibilities. Understanding both concepts enables software engineers to develop reliable products, respect intellectual property, and follow professional standards.
 
- Practical Example
-A company developing banking software can obtain certification to demonstrate that its product meets security standards. It can also use a software license to define how customers are allowed to use the application.
+ 
