@@ -68,7 +68,8 @@ Checks the current state of the working directory and staged changes.
 ```bash
 git log --oneline
 ```
-Displays the project's commit history in a compact format.## 8. Real-World Examples
+Displays the project's commit history in a compact format.
+## 8. Real-World Examples
 
 - **Economic:** Online banking software allows customers to transfer money without visiting a bank, saving time and operational costs.
 
@@ -76,4 +77,4 @@ Displays the project's commit history in a compact format.## 8. Real-World Examp
 
 - **Environmental:** Smart electricity management systems help monitor energy consumption and reduce unnecessary electricity use.
 
-- **Safety:** Software testing in transportation systems helps identify errors that could affect passenger safety.s
+- **Safety:** Software testing in transportation systems helps identify errors that could affect passenger safety
