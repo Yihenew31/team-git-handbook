@@ -1,4 +1,5 @@
 # team-git-handbook
 
-Team Members:
+Team Members: Yishak Tesfaye - Contributor - 1760/18
+
 
