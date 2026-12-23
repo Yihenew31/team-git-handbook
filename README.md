@@ -1,4 +1,3 @@
 # team-git-handbook
 
-Team Members:
-
+Team Members: Yisak Gulilat (Developer)
